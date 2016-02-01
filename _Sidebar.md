@@ -22,4 +22,4 @@
     * [Simple login](https://github.com/koffienl/ESPimatic/wiki/Simple-login)
     * [Format SPIFFS](https://github.com/koffienl/ESPimatic/wiki/Format-SPIFFS)
 * [Simple API](https://github.com/koffienl/ESPimatic/wiki/Simple-API)
-* Pimatic examples
+* [Pimatic examples](https://github.com/koffienl/ESPimatic/wiki/Pimatic-examples)
