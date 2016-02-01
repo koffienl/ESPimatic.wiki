@@ -1,4 +1,5 @@
 * [Home](https://github.com/koffienl/ESPimatic/wiki)
+    * [Why ESPimatic?](https://github.com/koffienl/ESPimatic/wiki/Why-ESPimatic%3F)
 * Installing
     * [Installing ESPimatic](https://github.com/koffienl/ESPimatic/wiki/Installing-ESPimatic)
     * [Upgrading ESPimatic](https://github.com/koffienl/ESPimatic/wiki/Upgrading-ESPimatic)
