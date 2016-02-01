@@ -9,18 +9,18 @@ To send a IR command over the IR LED you need to use the api. Find out the raw I
 # LED Matrix
 action = [matrix_brightness][matrix_display]  
 value = [status][0-15][on-off]  
-    * matrix_brightness : set or get info about intensity
-        * status : use status for requesting current intensity
-        * 0-15 Use a value from 0 up to15 to change the intensity of the LED's
-    * matrix_display : set the LED Matrix power
-        * on-off : change the power state of the LED Matrix
+* matrix_brightness : set or get info about intensity
+    * status : use status for requesting current intensity
+    * 0-15 Use a value from 0 up to15 to change the intensity of the LED's
+* matrix_display : set the LED Matrix power
+    * on-off : change the power state of the LED Matrix
 
 # Relays
 action = [relay1-4]  
 value = [status][on-off]  
-    * relay1-4 : set or get info about relay 1 to 4
-        * status : use status for requesting current state
-        * on-off : change the state of the relay
+* relay1-4 : set or get info about relay 1 to 4
+    * status : use status for requesting current state
+    * on-off : change the state of the relay
 
 # Reset
 action = [reset]  
