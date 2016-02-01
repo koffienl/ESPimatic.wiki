@@ -2,5 +2,5 @@ Here you can configure a attached IR LED. Use a resistor if needed. In my experi
 
 [image]
 
-Enable : Turn the use of the sensor on or off
-Pin : Select the connected GPIO for the IR LED
+* Enable : Turn the use of the sensor on or off
+* Pin : Select the connected GPIO for the IR LED
