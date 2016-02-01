@@ -21,5 +21,5 @@
     * [Simple firmware update](https://github.com/koffienl/ESPimatic/wiki/Simple-firmware-update)
     * [Simple login](https://github.com/koffienl/ESPimatic/wiki/Simple-login)
     * [Format SPIFFS](https://github.com/koffienl/ESPimatic/wiki/Format-SPIFFS)
-* Simple API
+* [Simple API](https://github.com/koffienl/ESPimatic/wiki/Simple-API)
 * Pimatic examples
