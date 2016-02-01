@@ -4,10 +4,10 @@
     * [Installing ESPimatic](https://github.com/koffienl/ESPimatic/wiki/Installing-ESPimatic)
     * [Upgrading ESPimatic](https://github.com/koffienl/ESPimatic/wiki/Upgrading-ESPimatic)
 * Menu -> Hardware
-    * DS18B20
-    * LED Matrix
-    * IR LED
-    * Relay
+    * [DS18B20](https://github.com/koffienl/ESPimatic/wiki/DS18B20)
+    * [LED Matrix](https://github.com/koffienl/ESPimatic/wiki/DHT)
+    * [IR LED](https://github.com/koffienl/ESPimatic/wiki/IR-LED)
+    * [Relay](https://github.com/koffienl/ESPimatic/wiki/Relay)
     * DHT
 * Menu -> System
     * WiFi
