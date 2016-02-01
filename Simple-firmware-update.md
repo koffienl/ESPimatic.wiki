@@ -1,0 +1,1 @@
+If, for some reason, you can't use the firmware.html on ESPimatic, you can allways use the build-in dimplified firmware uploader. Go to http://esp-ip/updatefwm to upload a new compile BIN file.
