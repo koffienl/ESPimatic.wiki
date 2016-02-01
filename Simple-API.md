@@ -3,6 +3,7 @@ Baiscly you need to contact the URL http://esp-ip/api with up to 3 variables: ac
 
 # IR LED
 action = ir
+
 value = [3420,1592,500,1128,464,1160 ...]
 To send a IR command over the IR LED you need to use the api. Find out the raw IR command for your device. You could build a ESP/Arduino with this [library](http://www.righto.com/2009/08/multi-protocol-infrared-remote-library.html) to find the raw IR command.
 
