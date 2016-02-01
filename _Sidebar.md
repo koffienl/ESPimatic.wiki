@@ -16,7 +16,8 @@
     * Filemanager
     * System
 * Unlisted pages
-    * Simple file update
-    * Simple firmware update
-    * Simple login
+    * [Simple file upload](https://github.com/koffienl/ESPimatic/wiki/Simple-file-upload)
+    * [Simple firmware update](https://github.com/koffienl/ESPimatic/wiki/Simple-firmware-update)
+    * [Simple login](https://github.com/koffienl/ESPimatic/wiki/Simple-login)
+    * [Format SPIFFS](https://github.com/koffienl/ESPimatic/wiki/Format-SPIFFS)
 * Simple API
