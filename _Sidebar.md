@@ -22,3 +22,4 @@
     * [Simple login](https://github.com/koffienl/ESPimatic/wiki/Simple-login)
     * [Format SPIFFS](https://github.com/koffienl/ESPimatic/wiki/Format-SPIFFS)
 * Simple API
+* Pimatic examples
