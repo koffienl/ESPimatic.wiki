@@ -1,0 +1,3 @@
+The ESPimatic GUI heavily relies on bootstrap and jquery. For minimals flash usage and to speed up the pages, it is all loaded from internet.
+If you don't want (or can't) load this from the internet, you can upload the required files to the SPIFFS of ESPimatic.
+To do this, upload all the files in the subfolder 'Upload this to host bootstrap' from the base folder 'Upload this to SPIFFS'. After that, go to System -> System and check the option 'use local bootstrap'. From now on, all the required files are loaded from the ESP instead of internet.
