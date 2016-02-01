@@ -8,7 +8,7 @@
     * [LED Matrix](https://github.com/koffienl/ESPimatic/wiki/DHT)
     * [IR LED](https://github.com/koffienl/ESPimatic/wiki/IR-LED)
     * [Relay](https://github.com/koffienl/ESPimatic/wiki/Relay)
-    * DHT
+    * [DHT](https://github.com/koffienl/ESPimatic/wiki/DHT)
 * Menu -> System
     * WiFi
     * Pimatic
