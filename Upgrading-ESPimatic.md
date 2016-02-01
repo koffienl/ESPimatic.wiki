@@ -1,0 +1,4 @@
+# Upgrading ESPimatic
+When upgrading ESPimatic there are 2 things to upgrade. First the flash. This can be done the same as installing, but if you have enough flash space, you can upload the local compiled BIN to the webpage.
+To do this, open the new .INO file in Arduino IDE and choos Sketch -> Export compiled binary. A compile file called ESPimatic.cpp.generic.bin will show in the filder where the .INO file exists. On the ESPimatic site, go to Configure -> System -> Firmware and upload the compiled .BIN file. after uploading it will reboot into the new flash.
+The second part is uploading any new or change HTML/JS/CSS files. Go to System -> Filemanager and upload the changed files. You now have succesfully upgraded ESPimatic.
