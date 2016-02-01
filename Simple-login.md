@@ -1,0 +1,1 @@
+If, for some reason, you can't use the login.html on ESPimatic, you can allways use the build-in dimplified login. Go to http://esp-ip/loginm to login to ESPimatic. You still will get the full GUI after logging in.
