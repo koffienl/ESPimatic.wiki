@@ -1,0 +1,2 @@
+If, for some reason, you can't use the filemanager.html on ESPimatic, you can allways use the build-in dimplified file uploader.
+Go to http://esp-ip/fuploadm to upload any files. You can't delete files with this page.
