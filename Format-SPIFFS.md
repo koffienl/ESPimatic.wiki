@@ -1,0 +1,1 @@
+If, for some reason, you want to delete the entire SPIFFS, you can allways use the build-in dimplified format. Go to http://esp-ip/format to format the SPIFFS. **This will NOT aks for any confirmation and delete everything immediately on the SPIFFS.**
