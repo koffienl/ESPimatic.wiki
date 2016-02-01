@@ -20,3 +20,6 @@ For example, when upload a compressed test.html the filename should be index.htm
 In the Files section you can see all the current files on SPIFFS. You can delete the selected file in the list. Deleting a file is irreversible!
 
 In the Upload section you can upload files from your local computer to the SPIFFS.
+
+**WARNING:**
+Due to the nature of SPIFFS the filename is set to a maximum of 32 characters, including the folder name (/js , /css and /fonts). Files uploaded to the 'root' (normal files) get a / as first character. This also counts as 1 of the 32 characters!
