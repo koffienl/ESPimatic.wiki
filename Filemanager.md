@@ -23,3 +23,4 @@ In the Upload section you can upload files from your local computer to the SPIFF
 
 **WARNING:**
 Due to the nature of SPIFFS the filename is set to a maximum of 32 characters, including the folder name (/js , /css and /fonts). Files uploaded to the 'root' (normal files) get a / as first character. This also counts as 1 of the 32 characters!
+Because of this limitation, the supplied bootstrap.min.css files is editted for shorter fonts names. Do no use the originale files.
