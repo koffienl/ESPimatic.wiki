@@ -15,7 +15,7 @@ After logging you will get a cookie with a 24 hour lifetime. When you visit any 
 * API key : When basic authentication is enabled, you need a API key to communicate with the API
 
 # Device Settings
-    * Use local Bootstrap : Select this option to load all the Bootstrap and jquery files from SPIFFS
+    * Use local Bootstrap : Select this option to load all the Bootstrap and jquery files from SPIFFS. Currently ESPimatic will **not** check if all the needed files are available on SPIFFS.
     * Device name : You can give your ESPimatic a name. It is only used on the homepage and for future features. mDNS is not supported.
 
 # GPIO Configuration
