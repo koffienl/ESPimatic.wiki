@@ -5,7 +5,7 @@
     * [Upgrading ESPimatic](https://github.com/koffienl/ESPimatic/wiki/Upgrading-ESPimatic)
 * Menu -> Hardware
     * [DS18B20](https://github.com/koffienl/ESPimatic/wiki/DS18B20)
-    * [LED Matrix](https://github.com/koffienl/ESPimatic/wiki/DHT)
+    * [LED Matrix](https://github.com/koffienl/ESPimatic/wiki/LED-Matrix)
     * [IR LED](https://github.com/koffienl/ESPimatic/wiki/IR-LED)
     * [Relay](https://github.com/koffienl/ESPimatic/wiki/Relay)
     * [DHT](https://github.com/koffienl/ESPimatic/wiki/DHT)
