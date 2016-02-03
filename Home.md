@@ -1,6 +1,6 @@
 Welcome to the ESPimatic wiki!
 
-# Current version : 0.1.24
+# Current version : 0.1.25
 
 # Supported hardware:
 - ESP8266 (highly recommended: 4M flash)
