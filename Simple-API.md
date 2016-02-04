@@ -1,5 +1,8 @@
 There is a very simple API over HTTP available to communicate with ESPimatic.
-Baiscly you need to contact the URL http://esp-ip/api with up to 3 variables: action, value and api
+Baiscly you need to contact the URL http://esp-ip/api with up to 3 variables: action, value and api. If you have security enable, make sure you add your api key is extra option.
+
+Example for getting status of relay1 with security enabeld: `http://esp-ip/api?action=relay1&value=status&api=key`
+
 
 # IR LED
 action = ir  
