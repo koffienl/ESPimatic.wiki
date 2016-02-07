@@ -4,7 +4,7 @@
     * Problem with bootstraplayout on login page
     * Setting a new user/pass when authentication is disabled would set the authentication enabled
     * Reboot from menu not working when logged in
-    * Grabage text on new, exmpty variables
+    * Grabage text on new, exmpty variables (please re-save one time a setting to regenerate correct EEPROM checksum after upgrade)
 * Feature(s) added:
     * kWh power monitor with interrut sensor
     * Only show configured sensors and devices on root page
