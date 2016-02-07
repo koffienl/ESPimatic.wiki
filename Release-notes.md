@@ -8,6 +8,7 @@
 * Feature(s) added:
     * kWh power monitor with interrut sensor
     * Only show configured sensors and devices on root page
+    * Added DeepSleep support (see [wiki](https://github.com/koffienl/ESPimatic/wiki/System#device-settings) for more info)
 
 # 0.1.25
 * Bug(s) fixed:
