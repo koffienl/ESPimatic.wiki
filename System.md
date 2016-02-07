@@ -17,6 +17,7 @@ After logging you will get a cookie with a 24 hour lifetime. When you visit any 
 # Device Settings
 * Use local Bootstrap : Select this option to load all the Bootstrap and jquery files from SPIFFS. Currently ESPimatic will **not** check if all the needed files are available on SPIFFS.
 * Device name : You can give your ESPimatic a name. It is only used on the homepage and for future features. mDNS is not supported.
+* Enable DeepSleep : Select this option to enable Deep Sleep. Caution : You need to wire GPIO16 with RESET pin on the ESP to be able to wake from sleep. Select what ESPimatic should do on wakeup. Backdoor Variable : enter a variable name you created on Pimatic. When ESPimatic wakes from DeepSleep it will check the value of the variable, when the value is set to 1 it will not go into DeepSleep.
 
 # GPIO Configuration
 Here you can select all the available GPIO's you have and/or want to use for ESPimatic. Unselected GPIO's are not selectable for sensors.
