@@ -1,3 +1,14 @@
+# 0.1.26
+* Bug(s) fixed:
+    * Uptime timer issue with some ESP's , probably fixed
+    * Problem with bootstraplayout on login page
+    * Setting a new user/pass when authentication is disabled would set the authentication enabled
+    * Reboot from menu not working when logged in
+    * Grabage text on new, exmpty variables
+* Feature(s) added:
+    * kWh power monitor with interrut sensor
+    * Only show configured sensors and devices on root page
+
 # 0.1.25
 * Bug(s) fixed:
 * Feature(s) added:
