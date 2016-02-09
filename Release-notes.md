@@ -1,3 +1,10 @@
+# 0.1.27
+* Bug(s) fixed:
+    * No login in AP mode when authentication enabled
+* Feature(s) added:
+    * Receive 433Mhz RF and retransmit to Pimatic homeduino
+    * When in AP mode (because of unable to connect to existing WiFi), reboot after 5 minutes
+
 # 0.1.26
 * Bug(s) fixed:
     * Uptime timer issue with some ESP's , probably fixed
