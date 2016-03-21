@@ -31,6 +31,6 @@ value = [true]
 Reset all EEPROM information without confirmation
 
 # Reboot
-action = [reset]  
+action = [reboot]  
 value = [true]  
 Restart the ESP without confirmation
